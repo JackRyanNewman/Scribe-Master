@@ -1,0 +1,264 @@
+/*#################################################################################################*/
+/*Root varibles and body*/
+
+  :root{
+    --device-zoom: 2;
+    --text: .9rem;
+    --light:  #6c757d;
+    --dark: #687178;
+  }
+  
+  *:focus{
+      box-shadow: none !important;
+  }
+
+  .invert { 
+    filter: invert(100%); 
+  }
+  
+/*#################################################################################################*/
+/*Main Body*/
+  html{
+    zoom: var(--device-zoom);
+    height: 100%;
+    width: 100%;
+    font-size: var(--text);
+  }
+
+  body{
+    height: 100%;
+    width: 100%;
+  }
+
+
+  #app{
+    display: flex;
+    flex-direction: column; /* Arrange items vertically */
+    height: 100%;
+    width: 100%;
+  }
+
+  #Center{
+    flex: 1; 
+    display: flex; 
+    align-items: center;
+    justify-content: center; 
+    
+    
+    margin-top: 15px;
+    margin-bottom: 15px;
+  }
+
+/*#################################################################################################*/
+/*WebHeader*/
+	/*===============================================*/
+	/*Main*/
+    #Web_Header{
+      background-color: #6c757d !important;
+      zoom: .75;
+    }
+
+    #Web_Header_Content{
+      display: flex;
+      justify-content: space-between;
+      margin-left: 10px;
+    }
+  /*=================================*/
+  /*Left Container*/	
+    #Web_Header_Left_Container{
+      zoom: var(--web-header-left-content);
+    }
+    #Web_Header_Text{
+      margin-left: 10px;
+      color: white;
+      font-size: large;
+      font-weight: 500;
+      font-style: oblique; 
+    }
+    #Web_Header_Sub_Text{
+      margin-right: 20px;
+      color: white;
+      font-size: xx-small;
+      font-style: oblique; 
+    }
+  /*=================================*/
+  /*Right Container*/
+  #Web_Header_Right_Container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    font-style: oblique; 
+    zoom: .70;
+    font-size: .75rem !important;
+    margin-top: 1px;
+    height: 100%;
+  }
+    #Header_Button_Resume{
+      background-color: #537180;
+      border-color: #577583; 
+    }
+    
+    #Header_Button_Resume:active{
+      background-color: #7f9dab;
+      border-color: #7f9dab;
+      transform: scale(.99,.99);
+    }
+    #Header_Button_Save{
+      background-color: #709e5c; 
+      border-color: #6d915c;
+      transform: scale(.99,.99);
+    }
+    #Header_Button_Save:active{
+      background-color: #7f9dab;
+      border-color: #7f9dab;
+      transform: scale(.99,.99);
+    }
+
+    #Removed_Symbols{
+      min-width: 200px;
+    }
+
+
+/*#################################################################################################*/
+/*Web_Footer*/
+  footer {
+    display: flex;
+    justify-content: space-around; /* Center the items horizontally */
+    align-items: flex-start; /* Center the items vertically */
+    width: 100%; /* Make the footer span the entire width */
+    background-color: #f8f9fa; /* Light background */
+    
+  }
+
+  /* Style for each flex item inside footer */
+  footer .flex-item {
+    margin: 0 10px; /* Space between items */
+  }
+
+  .sub_text{
+    font-size: .5rem;
+  }
+
+         
+/*#################################################################################################*/
+/*Flip Cards*/
+  /*-------------------------------------------*/
+    #Flash_Card{
+      display: flex;
+      flex-direction: column;
+      background-color: #f8f9fa;
+      border-color: var(--light);
+      border-width: 5px;
+      min-width: 400px;
+      min-height: 300px;
+    }
+
+    .card-text{
+      font-size: 8rem;
+      margin-left: 10px;
+    }
+  /*-------------------------------------------*/
+  /*Contents*/
+    .Flash_Buttons{
+      overflow: visible !important;
+      position: relative;
+      
+      display: flex;
+      justify-content: space-between;
+     
+      border: 0px;
+      border-radius: 0px;
+      background-color: var(--light);
+      overflow: visible !important;
+    }
+
+  
+    .file-input {
+      display: none; /* Hides the default file input button */
+    }
+    
+    /* Style the label to look like a button */
+    .file-label {
+      background-color: var(--dark); /* Green background */
+      color: white; /* White text */
+      padding: 5px 3px; /* Button padding */
+      border-radius: 5px; /* Rounded corners */
+      cursor: pointer; /* Change cursor to pointer to indicate it's clickable */
+      text-align: center;
+      display: flex;
+   
+      border-right: 0px;
+      border-top-right-radius: 0px;
+      border-bottom-right-radius: 0px;
+    }
+
+    .type-group{
+      display: flex;
+      flex-direction: row;
+    }
+
+    /*-------------------------------------------*/
+    /*type-group children*/
+      .type-group *{
+        padding-top: 0px;
+        padding-bottom: 0px;
+      }
+
+      .type-group .btn{
+        background-color: var(--dark) !important;
+        font-size: 90%;
+      }
+
+      .type-group > :nth-child(1){
+        border-right: none;
+        border-top-right-radius: 0px;
+        border-bottom-right-radius: 0px;
+      }
+
+      .type-group > :nth-child(n+2){
+        padding-left: 5px;
+        padding-right: 5px;
+        border-left: none;
+      }
+
+      .type-group .btn i{
+        zoom: .9;
+      }
+
+    
+    /* .form-select{
+      background-color: #f8f9fa;
+    } */
+
+    #FILE_STUFF{
+      font-size: 75%;
+    }
+
+
+    
+
+   /*-------------------------------------------*/
+   /*Floatinig Labels*/
+    #Floating_Count_Top {
+      position: absolute;  /* Position it relative to the card */
+      top: 10px;  /* Adjust based on where you want it */
+      right: 10px; /* Adjust based on where you want it */
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      padding: 8px;
+      border-radius: 5px;
+      font-size: 14px;
+      z-index: 10; /* Ensures it's on top of other elements in the card */
+    }
+    
+    #Floating_Count_Bot{
+      position: absolute;  /* Position it relative to the card */
+      bottom: 80px;  /* Adjust to the bottom of the card */
+      right: 10px;   /* Adjust to the right of the card */
+      color: black;
+      padding: 8px;
+      border-radius: 5px;
+      font-size: 14px;
+      z-index: 10; /* Ensures it's on top of other elements in the card */
+    }
